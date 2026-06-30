@@ -1,0 +1,49 @@
+canonical_identifier: bkk:krp/KR4b0076/v1
+canonical_location: https://kanripo.org/bkk/KR4b0076/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 王褒集二卷
+  identifiers:
+    krp: KR4b0076
+  tags:
+    kr-categories: KR4b
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0076.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR4b0076_001.yaml, hash: 'sha256:c65b3a87ec9bd6eabbd6291ccb95f11fa7bf7fe7be9471ebebfdbb74cbc9ae58'}
+  - {seq: 2, filename: KR4b0076_002.yaml, hash: 'sha256:3218315afdbc78a0a7f0ff38e07391b7bf67cd1f7195bd2c107617a356155536'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4b0076_001.markers.yaml, hash: 'sha256:9cef157f1cc0137e058fdb334401629248d244fe497544fc33f46e52e55d9da0'}
+  - {seq: 2, role: markers, filename: assets/KR4b0076_002.markers.yaml, hash: 'sha256:be688428441331bc84d27f34ab480314d9675c14bae68fbc6d51ef123b98bbee'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4b0076_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 3990
+  label: 樂府
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4b0076_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 5508
+  label: 卷二
+  type: section
+  level: 1
+hash: sha256:00717b7670ef867d5a54ff6118797157206690d725c9e36e0b1e345d4cb52958
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
